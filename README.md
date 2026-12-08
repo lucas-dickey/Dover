@@ -5,7 +5,7 @@
   This is the atlas you can actually run.</em>
 </p>
  
-<p align="center">
+<p align="center"> 
   <img alt="species" src="https://img.shields.io/badge/species-Columba_livia-5c6b3a">
   <img alt="python" src="https://img.shields.io/badge/python-3.9%2B-2f4a3c">
   <img alt="dependencies" src="https://img.shields.io/badge/dependencies-none-8a8f7a">
