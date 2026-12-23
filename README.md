@@ -15,7 +15,7 @@
   
 <p align="center"><code>python dover.py bench</code></p>
  
----
+--- 
 
 A rock dove packs about **310 million neurons** into a **2.1 gram** brain. Release one far from the loft and it leaves on a bearing: an odor map says where home is, a sun compass turns that into a direction to fly, and a known landscape can override both.
 
