@@ -16,7 +16,7 @@
 <p align="center"><code>python dover.py bench</code></p>
  
 --- 
-
+ 
 A rock dove packs about **310 million neurons** into a **2.1 gram** brain. Release one far from the loft and it leaves on a bearing: an odor map says where home is, a sun compass turns that into a direction to fly, and a known landscape can override both.
 
 `dover` is that circuit. Nineteen regions, sixteen pathways, and a ring of thirty-six heading populations you can lesion, clock-shift, and fly under overcast. The anatomy is literature. The dynamics are a model, and the model is labeled as one.
