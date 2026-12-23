@@ -4,7 +4,7 @@
   <em>FlyWire counted every synapse in a fly. Nobody has done that for a pigeon.<br>
   This is the atlas you can actually run.</em>
 </p>
- 
+  
 <p align="center"> 
   <img alt="species" src="https://img.shields.io/badge/species-Columba_livia-5c6b3a">
   <img alt="python" src="https://img.shields.io/badge/python-3.9%2B-2f4a3c">
@@ -12,7 +12,7 @@
   <img alt="scale" src="https://img.shields.io/badge/scale-310_million_neurons-a65d3f">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-cfcabb">
 </p> 
- 
+  
 <p align="center"><code>python dover.py bench</code></p>
  
 ---
