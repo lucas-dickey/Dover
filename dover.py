@@ -16,12 +16,12 @@ for a population.
 from __future__ import annotations
 
 import argparse
-import hashlib
+import hashlib 
 import json
 import math
 import sys
 from dataclasses import dataclass, field
-from pathlib import Path
+from pathlib import Path 
 
 ATLAS_PATH = Path(__file__).with_name("atlas.json")
 

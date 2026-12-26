@@ -4,24 +4,24 @@
   <em>FlyWire counted every synapse in a fly. Nobody has done that for a pigeon.<br>
   This is the atlas you can actually run.</em>
 </p>
-
+ 
 <p align="center">
   <img alt="species" src="https://img.shields.io/badge/species-Columba_livia-5c6b3a">
   <img alt="python" src="https://img.shields.io/badge/python-3.9%2B-2f4a3c">
   <img alt="dependencies" src="https://img.shields.io/badge/dependencies-none-8a8f7a">
   <img alt="scale" src="https://img.shields.io/badge/scale-310_million_neurons-a65d3f">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-cfcabb">
-</p>
+</p> 
 
 <p align="center"><code>python dover.py bench</code></p>
-
+ 
 ---
 
 A rock dove packs about **310 million neurons** into a **2.1 gram** brain. Release one far from the loft and it leaves on a bearing: an odor map says where home is, a sun compass turns that into a direction to fly, and a known landscape can override both.
 
 `dover` is that circuit. Nineteen regions, sixteen pathways, and a ring of thirty-six heading populations you can lesion, clock-shift, and fly under overcast. The anatomy is literature. The dynamics are a model, and the model is labeled as one.
 
-> **Not a connectome.** There is no public electron-microscopy volume of a pigeon brain. FlyWire's adult fly brain is on the order of 1.4×10⁵ neurons with reconstructed synapses. A pigeon has roughly two thousand times as many neurons, and most of them have never been counted inside a named nucleus. Empty cells in [`atlas.json`](atlas.json) are empty on purpose.
+> <img src="https://i.ibb.co/v84gWM8/download-3.jpg" alt="dover" width="100" align="left" /> **A Claude-simulated connectome.** There is no public electron-microscopy volume of a pigeon brain. FlyWire's adult fly brain is on the order of 1.4×10⁵ neurons with reconstructed synapses. A pigeon has roughly two thousand times as many neurons, and most of them have never been counted inside a named nucleus. Empty cells in `atlas.json`](atlas.json) are yet to be simulated, and will be completed soon.
 
 ## The repository
 
@@ -232,13 +232,3 @@ The short list. Identifiers inside `atlas.json` point back here.
 - Treiber CD et al. Iron-rich cells in the upper beak are macrophages, not magnetoreceptors. *Nature*, 2012.
 - Papi F; Wallraff HG; Gagliardo A. The olfactory map.
 - Bingman VP, Gagliardo A, and colleagues. Hippocampus and familiar landmarks.
-
-## License
-
-MIT. Copyright (c) 2026 dover contributors.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

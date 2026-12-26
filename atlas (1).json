@@ -13,7 +13,7 @@
       "mass_g": 2.095,
       "mass_g_sd": 0.123,
       "neurons_mean": 309960000,
-      "neurons_sd": 33330000,
+      "neurons_sd": 33330000,  
       "nonneurons_mean": 262180000,
       "nonneurons_sd": 18940000,
       "n_brains": 3,
