@@ -1,6 +1,6 @@
 <h1 align="center">dover</h1>
 <p align="center">
-  A homing pigeon's brain, mapped into three files.<br>
+  A homing pigeon's brain, mapped into three files by claude.<br>
   <em>FlyWire counted every synapse in a fly. Nobody has done that for a pigeon.<br>
   This is the atlas you can actually run.</em>
 </p>
